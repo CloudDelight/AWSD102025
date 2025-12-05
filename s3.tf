@@ -1,17 +1,17 @@
-resource "aws_s3_bucket" "demo" {
-  bucket = "clouddelight-demo-xyz-123"
+resource "aws_s3_bucket" "s3bucketdemo" {
+  bucket = "clouddelight-demo-bucket-123456"
 
   tags = {
     Name        = "My bucket"
-    Environment = "Dev"
+    Environment = "Demo"
   }
 }
 
-resource "aws_s3_bucket" "demo1" {
-  bucket = "clouddelight-demo-xyz-123456"
+resource "aws_s3_bucket" "s3bucketdemo1" {
+  bucket = "clouddelight-demo-bucket-12345678"
 
   tags = {
     Name        = "My bucket"
-    Environment = "Dev"
+    Environment = "Demo"
   }
 }
